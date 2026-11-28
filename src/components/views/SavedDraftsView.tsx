@@ -163,7 +163,7 @@ export const SavedDraftsView: React.FC<SavedDraftsViewProps> = ({
           Saved Videos & Comment Drafts — {account.localLabel || account.displayName}
         </h1>
         <p className="text-xs text-slate-600 dark:text-[#A8B6C8]">
-          All saved links, personal notes, and manual comment drafts are isolated to this account and stored in SQLite.
+          All saved links, personal notes, and manual comment drafts are isolated to this account in persistent storage.
         </p>
       </div>
 

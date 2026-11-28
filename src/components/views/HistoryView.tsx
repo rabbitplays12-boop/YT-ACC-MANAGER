@@ -32,7 +32,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
         <div>
           <h1 className="text-lg font-bold text-slate-900 dark:text-white">Workspace Watch & Search History</h1>
           <p className="text-xs text-slate-600 dark:text-[#A8B6C8]">
-            Isolated activity recorded for {account.localLabel || account.displayName} in local SQLite
+            Isolated activity recorded for {account.localLabel || account.displayName} in workspace storage
           </p>
         </div>
         <div className="flex items-center gap-2">
@@ -62,7 +62,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
       <div className="flex items-start gap-3 rounded-xl border border-[#2F80D6]/30 bg-[#2F80D6]/10 p-4 text-xs text-slate-700 dark:text-[#A8B6C8]">
         <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#2F80D6]" />
         <p className="leading-relaxed">
-          YouTube Data API v3 restricts programmatic access to your private Google Account watch-history playlist. YT Control Center tracks every video opened and search run inside this account&apos;s workspace in SQLite, and provides the direct link above for your full <span className="font-semibold text-slate-900 dark:text-white">youtube.com/feed/history</span>.
+          YouTube Data API v3 restricts programmatic access to your private Google Account watch-history playlist. YT Control Center tracks every video opened and search run inside this account&apos;s workspace database, and provides the direct link above for your full <span className="font-semibold text-slate-900 dark:text-white">youtube.com/feed/history</span>.
         </p>
       </div>
 

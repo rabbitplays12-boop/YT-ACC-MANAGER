@@ -321,7 +321,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </h2>
               <p className="mt-0.5 text-xs text-slate-600 dark:text-[#A8B6C8]">
                 {account.isPreview
-                  ? 'Preview workspaces persist your saved videos, notes, drafts, and embedded YouTube playback in SQLite. Connect a real Google account for live YouTube Data API feeds.'
+                  ? 'Preview workspaces persist your saved videos, notes, drafts, and embedded YouTube playback in workspace storage. Connect a real Google account for live YouTube Data API feeds.'
                   : 'OAuth tokens stay strictly in memory for security. Click Reconnect to refresh live YouTube Data API feeds, or launch any saved video below.'}
               </p>
             </div>

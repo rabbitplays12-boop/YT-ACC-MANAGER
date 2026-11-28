@@ -30,7 +30,7 @@ export const OnboardingView: React.FC<OnboardingViewProps> = ({
               Multi-Account YouTube Control Center
             </h1>
             <p className="mt-1.5 max-w-2xl text-sm text-[#A8B6C8]">
-              Connect multiple Google accounts, switch isolated workspaces in one click, search and watch YouTube videos, and organize notes and comment drafts in SQLite.
+              Connect multiple Google accounts, switch isolated workspaces in one click, search and watch YouTube videos, and organize notes and comment drafts in persistent storage.
             </p>
           </div>
         </div>

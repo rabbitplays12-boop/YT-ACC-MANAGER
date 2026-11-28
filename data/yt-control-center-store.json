@@ -1,0 +1,95 @@
+{
+  "accounts": [
+    {
+      "id": "cb0139d9-c442-4076-9dac-85fb7884ba06",
+      "google_sub": "112004204831341852867",
+      "display_name": "Rabbit Plays",
+      "local_label": "",
+      "email": "rabbitplays12@gmail.com",
+      "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocJUuIxAs8MKL-4vOMwsJYZmrkLW_VzOc_Y8JpKuUWp_7n5JRA=s96-c",
+      "channel_id": "",
+      "channel_title": "",
+      "channel_handle": "",
+      "channel_description": "",
+      "channel_thumbnail": "",
+      "subscriber_count": 0,
+      "video_count": 0,
+      "view_count": 0,
+      "uploads_playlist_id": "",
+      "is_preview": 0,
+      "created_at": "2026-11-28T16:13:44.481Z",
+      "updated_at": "2026-11-28T16:13:44.481Z",
+      "last_accessed_at": "2026-11-28T16:13:44.483Z"
+    }
+  ],
+  "account_tabs": [
+    {
+      "id": "f7714314-e132-4ab4-9982-5a6bc17179fb",
+      "account_id": "cb0139d9-c442-4076-9dac-85fb7884ba06",
+      "title": "Search YouTube",
+      "route_json": "{\"section\":\"search\"}",
+      "history_json": "[{\"route\":{\"section\":\"home\"},\"title\":\"Home\",\"address\":\"yt://home\"},{\"route\":{\"section\":\"search\",\"query\":\"newworldedit\"},\"title\":\"Search: newworldedit\",\"address\":\"yt://search?q=newworldedit\"},{\"route\":{\"section\":\"search\",\"query\":\"Neo World Edit\"},\"title\":\"Search: Neo World Edit\",\"address\":\"yt://search?q=Neo%20World%20Edit\"},{\"route\":{\"section\":\"accounts\"},\"title\":\"Accounts\",\"address\":\"yt://accounts\"},{\"route\":{\"section\":\"settings\"},\"title\":\"Settings\",\"address\":\"yt://settings\"},{\"route\":{\"section\":\"accounts\"},\"title\":\"Accounts\",\"address\":\"yt://accounts\"},{\"route\":{\"section\":\"settings\"},\"title\":\"Settings\",\"address\":\"yt://settings\"},{\"route\":{\"section\":\"home\"},\"title\":\"Home\",\"address\":\"yt://home\"},{\"route\":{\"section\":\"search\"},\"title\":\"Search YouTube\",\"address\":\"yt://search\"}]",
+      "history_index": 8,
+      "is_active": 1,
+      "sort_order": 0,
+      "updated_at": "2026-11-28T16:22:37.255Z"
+    }
+  ],
+  "watch_history": [
+    {
+      "id": "577c7588-fe66-46b1-910b-b6f884992b09",
+      "account_id": "cb0139d9-c442-4076-9dac-85fb7884ba06",
+      "item_type": "search",
+      "item_id": "newworldedit",
+      "title": "Searched: newworldedit",
+      "subtitle": "Rabbit Plays",
+      "thumbnail_url": "",
+      "url": "https://www.youtube.com/results?search_query=newworldedit",
+      "visited_at": "2026-11-28T16:15:47.756Z"
+    },
+    {
+      "id": "52b0e8a7-d1fc-492f-bb76-bef4f4ddf309",
+      "account_id": "cb0139d9-c442-4076-9dac-85fb7884ba06",
+      "item_type": "search",
+      "item_id": "Neo World Edit",
+      "title": "Searched: Neo World Edit",
+      "subtitle": "Rabbit Plays",
+      "thumbnail_url": "",
+      "url": "https://www.youtube.com/results?search_query=Neo%20World%20Edit",
+      "visited_at": "2026-11-28T16:15:55.073Z"
+    }
+  ],
+  "saved_videos": [],
+  "comment_drafts": [],
+  "activity_log": [
+    {
+      "id": "9ad05084-798b-4f48-a951-7d12794e7871",
+      "account_id": "cb0139d9-c442-4076-9dac-85fb7884ba06",
+      "action": "Account Added",
+      "detail": "Connected Rabbit Plays",
+      "created_at": "2026-11-28T16:13:44.483Z"
+    }
+  ],
+  "app_settings": [
+    {
+      "key": "theme",
+      "value": "dark"
+    },
+    {
+      "key": "defaultSection",
+      "value": "home"
+    },
+    {
+      "key": "density",
+      "value": "comfortable"
+    },
+    {
+      "key": "openExternalInNewTab",
+      "value": "true"
+    },
+    {
+      "key": "activeAccountId",
+      "value": "cb0139d9-c442-4076-9dac-85fb7884ba06"
+    }
+  ]
+}

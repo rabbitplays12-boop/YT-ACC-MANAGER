@@ -24,7 +24,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       <div>
         <h1 className="text-lg font-bold text-slate-900 dark:text-white">Settings & Setup Guide</h1>
         <p className="text-xs text-slate-600 dark:text-[#A8B6C8]">
-          Workspace appearance, startup defaults, SQLite storage details, and OAuth architecture notes.
+          Workspace appearance, startup defaults, database storage details, and OAuth architecture notes.
         </p>
       </div>
 
@@ -98,12 +98,12 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       <section className="rounded-xl border border-[#D5DFEC] bg-white p-5 dark:border-[#1E2D45] dark:bg-[#141F30]">
         <h2 className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white">
           <Database className="h-4 w-4 text-[#2F80D6]" />
-          <span>SQLite Persistence & Data</span>
+          <span>Database Persistence & Data</span>
         </h2>
 
         <div className="mt-4 space-y-4">
           <div className="rounded-lg border border-[#D5DFEC] bg-[#F4F7FB] p-3.5 dark:border-[#1E2D45] dark:bg-[#0B111B]">
-            <p className="text-xs font-medium text-slate-500 dark:text-[#A8B6C8]">Database File Path</p>
+            <p className="text-xs font-medium text-slate-500 dark:text-[#A8B6C8]">Active Storage Backend</p>
             <p className="mt-1 break-all font-mono text-xs text-slate-900 dark:text-white">{dbPath}</p>
           </div>
 
@@ -146,7 +146,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           </p>
           <p>
             <strong className="text-slate-900 dark:text-white">2. Why API Workspace + Embedded Player Instead of Full-Site Iframe:</strong>{' '}
-            YouTube enforces <code className="font-mono">X-Frame-Options: SAMEORIGIN</code> on <code className="font-mono">youtube.com</code> and <code className="font-mono">studio.youtube.com</code>, and browsers do not allow a web app to isolate Google session cookies inside third-party frames. Therefore, YT Control Center pairs real YouTube Data API v3 data, official YouTube IFrame video playback, and SQLite per-account workspace state, with one-click external links when full <code className="font-mono">youtube.com</code> interaction is needed.
+            YouTube enforces <code className="font-mono">X-Frame-Options: SAMEORIGIN</code> on <code className="font-mono">youtube.com</code> and <code className="font-mono">studio.youtube.com</code>, and browsers do not allow a web app to isolate Google session cookies inside third-party frames. Therefore, YT Control Center pairs real YouTube Data API v3 data, official YouTube IFrame video playback, and persistent per-account workspace state, with one-click external links when full <code className="font-mono">youtube.com</code> interaction is needed.
           </p>
           <p className="flex items-center gap-1.5 text-slate-700 dark:text-white">
             <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-500" />

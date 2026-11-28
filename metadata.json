@@ -1,6 +1,6 @@
 {
   "name": "YT Control Center",
-  "description": "Multi-account YouTube workspace powered by official Google OAuth, YouTube Data API v3, and local SQLite persistence.",
+  "description": "Multi-account YouTube workspace powered by official Google OAuth, YouTube Data API v3, and persistent database storage.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

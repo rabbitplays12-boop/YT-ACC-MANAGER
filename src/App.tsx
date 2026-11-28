@@ -829,12 +829,12 @@ export default function App() {
         }
         description={
           confirmState?.kind === 'remove-account'
-            ? 'This removes the account profile, its open tabs, saved videos, notes, and comment drafts from local SQLite storage.'
+            ? 'This removes the account profile, its open tabs, saved videos, notes, and comment drafts from persistent storage.'
             : confirmState?.kind === 'clear-history'
-            ? 'All recorded watch and search history entries for this account will be permanently deleted from SQLite.'
+            ? 'All recorded watch and search history entries for this account will be permanently deleted from workspace storage.'
             : confirmState?.kind === 'delete-saved'
             ? `Remove "${confirmState.title}" and its personal notes from this account's saved library?`
-            : 'This comment draft will be permanently deleted from local SQLite storage.'
+            : 'This comment draft will be permanently deleted from workspace storage.'
         }
         confirmLabel={
           confirmState?.kind === 'remove-account'
